@@ -259,7 +259,6 @@ export default function Home() {
         <div className="intro-inner">
           <div className="intro-label">
             <p className="eyebrow">01 / THE SHOP</p>
-            <span>GARDENA, CALIFORNIA</span>
           </div>
 
           <div className="intro-copy">
@@ -274,8 +273,6 @@ export default function Home() {
             </p>
 
             <div className="intro-details">
-              <span>INDEPENDENT AUTOMOTIVE REPAIR</span>
-              <span>PERSONAL SERVICE</span>
             </div>
           </div>
         </div>
@@ -315,7 +312,7 @@ export default function Home() {
                 className="card-link"
                 aria-label={`Request ${service.title}`}
               >
-                REQUEST SERVICE <span>↗</span>
+                BOOK NOW <span>↗</span>
               </a>
             </article>
           ))}
