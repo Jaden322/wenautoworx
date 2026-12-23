@@ -235,7 +235,7 @@ export default function Home() {
 
           <div className="hero-actions">
             <a href="#contact" className="primary-button">
-              REQUEST SERVICE <span>↗</span>
+              BOOK NOW <span>↗</span>
             </a>
 
             <a href="#services" className="secondary-button">
