@@ -267,7 +267,7 @@ export default function Home() {
             </h2>
 
             <p>
-              Wen Autoworx is an independent automotive repair business
+              Wen Autoworx is a Filipino-owned independent automotive repair business
               focused on practical solutions, quality workmanship, and
               keeping customers informed throughout the process.
             </p>
