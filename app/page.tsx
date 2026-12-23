@@ -639,32 +639,45 @@ export default function Home() {
         </form>
       </section>
 
-      {/* FOOTER */}
-      <footer>
-        <a href="#" className="logo">
-          <img src="/logo.png" alt="Wen Autoworx logo" />
+      
+{/* FOOTER */}
+<footer>
+  <a href="#" className="logo">
+    <img src="/logo.png" alt="Wen Autoworx logo" />
 
-          <div>
-            <span className="logo-wen">WEN</span>
-            <span className="logo-autoworx">AUTOWORX</span>
-          </div>
-        </a>
+    <div>
+      <span className="logo-wen">WEN</span>
+      <span className="logo-autoworx">AUTOWORX</span>
+    </div>
+  </a>
 
-        <div className="footer-socials">
-          {socialLinks.map((social) => (
-            <a
-              href={social.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              key={social.name}
-            >
-              {social.name}
-            </a>
-          ))}
-        </div>
+  <div className="footer-socials">
+    {socialLinks.map((social) => (
+      <a
+        href={social.url}
+        target="_blank"
+        rel="noopener noreferrer"
+        key={social.name}
+      >
+        {social.name}
+      </a>
+    ))}
+  </div>
 
-        <p>© 2026 WEN AUTOWORX. ALL RIGHTS RESERVED.</p>
-      </footer>
+  <p>© 2026 WEN AUTOWORX. ALL RIGHTS RESERVED.</p>
+
+  <div className="developer-credit">
+    <span>WEBSITE DESIGNED & DEVELOPED BY</span>
+    <strong>JADEN<span>.</span></strong>
+    <p>
+      Need a website for your business?{" "}
+      <a href="mailto:jadenfromroblox@gmail.com">
+        GET IN TOUCH ↗
+      </a>
+    </p>
+  </div>
+</footer>
+
     </main>
   );
 }
