@@ -50,13 +50,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     type: "website",
     images: [
-      {
-        url: "/logo.png",
-        width: 512,
-        height: 512,
-        alt: "Wen Autoworx logo",
-      },
-    ],
+  {
+    url: "/og-image.png",
+    width: 1200,
+    height: 630,
+    alt: "Wen Autoworx",
+  },
+],
   },
 
   twitter: {
@@ -64,7 +64,7 @@ export const metadata: Metadata = {
     title: "Wen Autoworx | Auto Repair in Gardena, CA",
     description:
       "Automotive repair, diagnostics, and maintenance in Gardena, California.",
-    images: ["/logo.png"],
+    images: ["/og-image.png"],
   },
 
   robots: {
