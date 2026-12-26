@@ -218,7 +218,7 @@ export default function Home() {
 
         <div className="hero-content">
           <p className="eyebrow">
-            INDEPENDENT AUTO REPAIR · GARDENA, CA
+            18928 S Broadway · GARDENA, CA
           </p>
 
           <h1>
