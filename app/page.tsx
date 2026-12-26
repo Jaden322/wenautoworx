@@ -254,30 +254,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* INTRO */}
-      <section className="intro section reveal">
-        <div className="intro-inner">
-          <div className="intro-label">
-            <p className="eyebrow">01 / THE SHOP</p>
-          </div>
-
-          <div className="intro-copy">
-            <h2>
-              <span>WE WILL FIX IT.</span>
-            </h2>
-
-            <p>
-              Wen Autoworx is a Filipino-owned independent automotive repair business
-              focused on practical solutions, quality workmanship, and
-              keeping customers informed throughout the process.
-            </p>
-
-            <div className="intro-details">
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* SERVICES */}
       <section className="services section" id="services">
         <div className="section-heading reveal">
